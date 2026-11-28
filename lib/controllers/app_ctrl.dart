@@ -66,7 +66,7 @@ class AppCtrl extends ChangeNotifier {
     return sdk.Session.fromConfigurableTokenSource(
       tokenSource,
       tokenOptions: const sdk.TokenRequestOptions(
-        agentName: 'IL_TUO_AGENT_NAME',
+        agentName: 'VocalAgent',
       ),
       options: sdk.SessionOptions(room: room),
     );

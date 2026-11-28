@@ -8,7 +8,7 @@ import 'package:logging/logging.dart';
 import 'package:uuid/uuid.dart';
 import 'package:flutter_dotenv/flutter_dotenv.dart';
 
-final String homepageAgentTokenEndpoint = 'https://livekit.com/api/homepage-agent/token';
+final String homepageAgentTokenEndpoint = 'https://livekit.com';
 
 enum AppScreenState { welcome, agent }
 
@@ -66,10 +66,11 @@ class AppCtrl extends ChangeNotifier {
     return sdk.Session.fromConfigurableTokenSource(
       tokenSource,
       tokenOptions: const sdk.TokenRequestOptions(
-        agentName: 'VocalAgent',
+        agentName: 'IL_TUO_AGENT_NAME',
       ),
       options: sdk.SessionOptions(room: room),
     );
+  }
 
   bool isSendButtonEnabled = false;
   bool isSessionStarting = false;

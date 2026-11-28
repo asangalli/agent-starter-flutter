@@ -65,9 +65,11 @@ class AppCtrl extends ChangeNotifier {
 
     return sdk.Session.fromConfigurableTokenSource(
       tokenSource,
+      tokenOptions: const sdk.TokenRequestOptions(
+        agentName: 'VocalAgent',
+      ),
       options: sdk.SessionOptions(room: room),
     );
-  }
 
   bool isSendButtonEnabled = false;
   bool isSessionStarting = false;
